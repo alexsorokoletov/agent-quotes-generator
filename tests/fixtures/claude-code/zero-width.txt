@@ -1,0 +1,2 @@
+⏺ Here is a​ line with zero‌width chars​ sprinkled in.
+And a line with a BOM:﻿done.

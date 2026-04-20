@@ -1,0 +1,13 @@
+node_modules/
+.svelte-kit/
+build/
+.wrangler/
+dist/
+.DS_Store
+.vite/
+playwright-report/
+test-results/
+.husky/_/
+*.log
+.env
+.env.local

@@ -1,0 +1,16 @@
+#!/usr/bin/env sh
+# Locked pre-commit: fast checks only. Full verify (build + e2e prod) runs in CI.
+# See CONTRIBUTING.md — PRs must also attach /code-review output.
+
+set -e
+
+echo "pre-commit › oxlint"
+pnpm run lint
+
+echo "pre-commit › oxfmt --check"
+pnpm run format:check
+
+echo "pre-commit › test:unit"
+pnpm run test:unit
+
+echo "pre-commit › ok"

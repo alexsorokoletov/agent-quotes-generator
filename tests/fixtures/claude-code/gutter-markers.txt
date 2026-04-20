@@ -1,0 +1,5 @@
+⏺ Starting migration…
+│ step 1: backup
+│ step 2: rename columns
+│ step 3: run backfill
+⏺ Done — migration applied.

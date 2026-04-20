@@ -1,0 +1,5 @@
+⏺ I'll take a look at the auth flow now.
+
+Let me check the relevant files:
+  src/auth/login.ts
+  src/auth/session.ts

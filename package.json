@@ -1,0 +1,55 @@
+{
+	"name": "agent-quotes",
+	"version": "0.1.0",
+	"private": true,
+	"license": "GPL-3.0-or-later",
+	"type": "module",
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"preview": "vite preview --port 4173",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
+		"lint": "oxlint",
+		"lint:fix": "oxlint --fix",
+		"format": "oxfmt .",
+		"format:check": "oxfmt --check .",
+		"test": "pnpm run test:unit -- --run",
+		"test:unit": "vitest --run --passWithNoTests",
+		"test:unit:watch": "vitest",
+		"test:e2e": "playwright test",
+		"test:e2e:prod": "PLAYWRIGHT_PROD=1 playwright test",
+		"verify": "pnpm run lint && pnpm run format:check && pnpm run check && pnpm run test:unit && pnpm run build && pnpm run test:e2e:prod",
+		"prepare": "husky"
+	},
+	"dependencies": {
+		"lz-string": "^1.5.0",
+		"marked": "^14.1.4",
+		"modern-screenshot": "^4.5.0",
+		"shiki": "^1.23.0"
+	},
+	"devDependencies": {
+		"@axe-core/playwright": "^4.10.0",
+		"@playwright/test": "^1.49.0",
+		"@sveltejs/adapter-static": "^3.0.6",
+		"@sveltejs/kit": "^2.8.0",
+		"@sveltejs/vite-plugin-svelte": "^5.0.0",
+		"@testing-library/jest-dom": "^6.6.3",
+		"@testing-library/svelte": "^5.2.4",
+		"@types/node": "^22.9.0",
+		"husky": "^9.1.7",
+		"jsdom": "^25.0.1",
+		"oxfmt": "^0.46.0",
+		"oxlint": "^1.61.0",
+		"svelte": "^5.2.0",
+		"svelte-check": "^4.0.9",
+		"typescript": "^5.6.3",
+		"vite": "^6.0.0",
+		"vitest": "^3.0.0"
+	},
+	"engines": {
+		"node": ">=24.0.0",
+		"pnpm": ">=10.0.0"
+	},
+	"packageManager": "pnpm@10.22.0"
+}

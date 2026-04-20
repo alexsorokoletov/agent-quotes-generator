@@ -1,0 +1,14 @@
+⏺ I'll look at the failing test now.
+
+⠋ Thinking…
+⠙ Reading src/lib/foo.ts…
+
+⏺ The bug is in `normalize()` — it's trimming the wrong edge.
+
+```ts
+export function normalize(s: string) {
+  return s.trimEnd();
+}
+```
+
+Fix: use `.trim()` instead.

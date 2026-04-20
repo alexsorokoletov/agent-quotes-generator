@@ -1,0 +1,4 @@
+⏺ Running tests…
+  PASS  src/lib/foo.test.ts
+  PASS  src/lib/bar.test.ts
+ tests: 42 passed
